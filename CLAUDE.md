@@ -10,7 +10,7 @@ Modern organizations already own heterogeneous AI hardware:
 
 * Consumer NVIDIA GPUs
 * DGX systems
-* Apple Silicon machines
+* Apple Silicon machines   
 * Workstations
 * Servers
 * Future accelerators
