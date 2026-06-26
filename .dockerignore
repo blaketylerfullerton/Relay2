@@ -1,0 +1,6 @@
+.git
+.github
+relay
+dist
+*.md
+CLAUDE.md
