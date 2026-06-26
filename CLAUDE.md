@@ -9,7 +9,7 @@ Relay is a research-driven systems project exploring a simple idea:
 Modern organizations already own heterogeneous AI hardware:
 
 * Consumer NVIDIA GPUs
-* DGX systems
+* DGX systems        
 * Apple Silicon machines
 * Workstations
 * Servers
