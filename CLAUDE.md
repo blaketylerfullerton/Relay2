@@ -4,7 +4,7 @@
 
 Relay is a research-driven systems project exploring a simple idea:
 
-> AI compute should behave like a cluster, not a collection of disconnected machines.
+> AI compute should behave like a cluster, not a collection of disco     nnected machines.
 
 Modern organizations already own heterogeneous AI hardware:
 
