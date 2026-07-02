@@ -4,7 +4,7 @@
 Relay is a WAN native runtime that turns geographically distributed heterogenious GPUs into a simple programmable AI compute fabric
 
 **Relay is the way to distribute an entire AI system**
-
+      
 Relay schedules the entire DAG
 
 One way to think about it
